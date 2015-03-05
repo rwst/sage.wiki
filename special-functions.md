@@ -10,4 +10,3 @@ I'm the sole author of additional symbolic:
 * lower incomplete gamma function ([#16697](http://trac.sagemath.org/ticket/16697))
 * Struve functions ([#16221](http://trac.sagemath.org/ticket/16221))
 * harmonic number function H(n,m) ([#16671](http://trac.sagemath.org/ticket/16671))
-* special values of lesser hyperbolic functions ([#10074](http://trac.sagemath.org/ticket/10074))
