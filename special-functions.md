@@ -10,3 +10,4 @@ I'm the sole author of additional symbolic:
 * lower incomplete gamma function ([#16697](http://trac.sagemath.org/ticket/16697))
 * Struve functions ([#16221](http://trac.sagemath.org/ticket/16221))
 * harmonic number function H(n,m) ([#16671](http://trac.sagemath.org/ticket/16671))
+* special values of Bessel functions ([#17678](http://trac.sagemath.org/ticket/17678)); including fix of: unsigned infinity cannot be coerced into SR ([#17777](http://trac.sagemath.org/ticket/17777))
